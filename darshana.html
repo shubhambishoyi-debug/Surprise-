@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For Darshana ❤️</title>
+</head>
+<body style="font-family: Arial; text-align: center; margin-top: 50px;">
+
+    <h2>Are you Darshana?</h2>
+
+    <input id="answer" 
+           type="text" 
+           placeholder="Type YES" 
+           style="padding: 10px; font-size: 16px;">
+
+    <button onclick="check()" 
+            style="padding: 10px 20px; font-size: 16px; margin-left: 10px;">
+        Submit
+    </button>
+
+    <h2 id="msg" style="color: red; margin-top: 40px;"></h2>
+
+    <script>
+        function check() {
+            let a = document.getElementById("answer").value.toLowerCase();
+
+            if (a === "yes") {
+                document.getElementById("msg").innerHTML = "I LOVE YOU ❤️";
+            } else {
+                document.getElementById("msg").innerHTML = "Wrong user ❌";
+            }
+        }
+    </script>
+
+</body>
+</html>
